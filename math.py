@@ -6,7 +6,7 @@ class Sum:
     def calculate(self):
         return self.a + self.b
 
-num = Sum(1, 2)
+num = Sum(40, 30)
 
 result = num.calculate()
 
